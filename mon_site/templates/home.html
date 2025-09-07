@@ -1,0 +1,1172 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+    <!-- Hero Section -->
+    <section class="hero-section text-center">
+        <div class="container">
+           
+            
+            <div class="mt-5">
+                <a href="{% url 'about' %}" class="btn btn-foundation me-3">Découvrir</a>
+                <a href="{% url 'vision' %}" class="btn btn-foundation me-3">Nous Soutenir</a>
+            </div>
+            <h1 class="hero-title">LES AMIS DE GAUCHER NSEKA</h1>
+            <p class="hero-subtitle">Œuvrer ensemble pour soutenir les personnes vulnérables et lutter contre la pauvreté en RDC</p>
+
+            <div>
+                <span class="hero-subtitle">Amour, Travail et Paix</span>
+            </div>
+
+            
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="section-title">Ridie NSEKA GAUCHER</h2>
+                    <div class="founder-badge">
+                        Fondateur de la Fondation LES AMIS DE GAUCHER NSEKA
+                    </div>
+                    <p class="lead">Humaniste engagé et défenseur des plus vulnérables</p>
+                    <p style="text-align: justify;">Ridie NSEKA GAUCHER est un humaniste congolais profondément engagé dans la lutte contre la pauvreté et l'exclusion sociale. Son parcours personnel et son empathie naturelle l'ont conduit à créer cette fondation pour venir en aide aux personnes les plus démunies.</p>
+                    <p style="text-align: justify;">Convaincu que chaque être humain mérite dignité et respect, il consacre son énergie et ses ressources à soulager les souffrances des plus vulnérables : enfants en situation difficile, personnes âgées abandonnées, malades sans soutien, et personnes handicapées marginalisées.</p>
+                    <p style="text-align: justify;">Sa vision est celle d'une société congolaise plus juste et solidaire, où les plus forts tendent la main aux plus faibles et où personne n'est laissé pour compte.</p>
+                    <a href="{% url 'about' %}" class="btn btn-foundation mt-3">En savoir plus</a>
+                </div>
+                <div class="col-lg-6 mt-5 mt-lg-0 text-center">
+                    <img src="{% static 'images/fondateur.png' %}" alt="Ridie NSEKA GAUCHER, Fondateur" class="img-fluid about-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects-section">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <h2 class="section-title">Nos Actions Sur Le Terrain</h2>
+                    <p class="lead">Des initiatives concrètes pour aider les personnes vulnérables</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-6 col-lg-4">
+                    <div class="project-card">
+                        <img src="{% static 'images/a2.jpeg' %}" class="img-fluid" alt="Soutien aux enfants">
+                        <div class="project-overlay">
+                            <h4>Soutien aux Enfants Orphelins de la MAISON KWETU</h4>
+                            <p>Kits scolaires et aide alimentaire pour les enfants vulnérables</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="project-card">
+                        <img src="{% static 'images/b3.jpeg' %}" class="img-fluid" alt="Aide aux personnes âgées">
+                        <div class="project-overlay">
+                            <h4>Soutien aux Enfants Orphelins de la MAISON KWETU</h4>
+                            <p>Kits scolaires et aide alimentaire pour les enfants vulnérables</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="project-card">
+                        <img src="{% static 'images/a3.jpeg' %}" class="img-fluid" alt="Soins de santé">
+                        <div class="project-overlay">
+                            <h4>Soutien aux Enfants Orphelins de la MAISON KWETU</h4>
+                            <p>Kits scolaires et aide alimentaire pour les enfants vulnérables</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5">
+                <a href="{% url 'projects' %}" class="btn btn-foundation">Voir toutes nos actions</a>
+            </div>
+        </div>
+    </section>
+    <!-- Full Width Project 1 -->
+    <section class="fullwidth-project-section py-0">
+        <div class="container-fluid p-0">
+            <div class="row g-0">
+                <div class="col-lg-6">
+                    <div class="fullwidth-project-image">
+                        <img src="{% static 'images/d1.jpeg' %}" class="img-fluid" alt="Visite à la Maison Kwetu">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="fullwidth-project-content d-flex align-items-center">
+                        <div class="content-wrapper">
+                            <h3>Journée de Solidarité à la MAISON KWETU - 6 Août 2025</h3>
+                            <p>Notre organisation a consacré une journée spéciale aux enfants orphelins de la Maison Kwetu en apportant un soutien matériel et affectif. Nous avons remis des fournitures scolaires complètes, des tenues vestimentaires et des denrées alimentaires nutritives. Des ateliers ludopédagogiques ont été animés pour stimuler leur épanouissement global.</p>
+                            <ul class="project-details">
+                                <li><i class="fas fa-check-circle me-2"></i> Remise de kits scolaires complets</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Appui nutritionnel régulier</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Animations socio-éducatives</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Accompagnement sanitaire et psychologique</li>
+                            </ul>
+                            <div class="project-stats mt-4">
+                                <div class="row">
+                                    <div class="col-4">
+                                        <div class="stat-number">150+</div>
+                                        <div class="stat-label">Enfants parrainés</div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="stat-number">500+</div>
+                                        <div class="stat-label">Kits offerts</div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="stat-number">12</div>
+                                        <div class="stat-label">Mois de soutien</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Width Project 2 (Reversed) -->
+    <section class="fullwidth-project-section py-0">
+        <div class="container-fluid p-0">
+            <div class="row g-0 flex-lg-row-reverse">
+                <div class="col-lg-6">
+                    <div class="fullwidth-project-image">
+                        <img src="{% static 'images/b1.jpeg' %}" class="img-fluid" alt="Ateliers éducatifs">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="fullwidth-project-content d-flex align-items-center">
+                        <div class="content-wrapper">
+                            <h3>Initiatives Pédagogiques pour Jeunes Vulnérables</h3>
+                            <p>Notre programme d'apprentissage cherche à garantir aux enfants défavorisés l'accès à un enseignement de valeur. Nous réhabilitons des espaces éducatifs, qualifions des éducateurs et mettons à disposition des ressources didactiques appropriées pour instaurer un cadre propice au développement intellectuel.</p>
+                            <ul class="project-details">
+                                <li><i class="fas fa-check-circle me-2"></i> Réhabilitation d'établissements scolaires</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Perfectionnement du personnel enseignant</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Dotation en supports pédagogiques</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Système de parrainage éducatif</li>
+                            </ul>
+                            <div class="project-stats mt-4">
+                                <div class="row">
+                                    <div class="col-4">
+                                        <div class="stat-number">5</div>
+                                        <div class="stat-label">Écoles appuyées</div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="stat-number">45</div>
+                                        <div class="stat-label">Éducateurs formés</div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="stat-number">800+</div>
+                                        <div class="stat-label">Apprenants bénéficiaires</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Width Project 3 -->
+    <section class="fullwidth-project-section py-0">
+        <div class="container-fluid p-0">
+            <div class="row g-0">
+                <div class="col-lg-6">
+                    <div class="fullwidth-project-image">
+                        <img src="{% static 'images/c1.jpeg' %}" class="img-fluid" alt="Soutien alimentaire">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="fullwidth-project-content d-flex align-items-center">
+                        <div class="content-wrapper">
+                            <h3>Programme Nutritionnel pour Familles Nécessiteuses</h3>
+                            <p>Notre initiative de soutien alimentaire cible l'assistance aux familles en condition de vulnérabilité critique. Nous dispensons des colis nutritionnels équilibrés et mettons en place des restaurants sociaux pour garantir la salubrité alimentaire des groupes les plus défavorisés.</p>
+                            <ul class="project-details">
+                                <li><i class="fas fa-check-circle me-2"></i> Attribution de colis alimentaires</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Services de restauration collective</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Projet de nutrition infantile</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Information sur les bonnes pratiques alimentaires</li>
+                            </ul>
+                            <div class="project-stats mt-4">
+                                <div class="row">
+                                    <div class="col-4">
+                                        <div class="stat-number">1200+</div>
+                                        <div class="stat-label">Ménages assistés</div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="stat-number">8</div>
+                                        <div class="stat-label">Localités desservies</div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="stat-number">15+</div>
+                                        <div class="stat-label">Tonnes de vivres</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Width Project 4 (Reversed) -->
+    <section class="fullwidth-project-section py-0">
+        <div class="container-fluid p-0">
+            <div class="row g-0 flex-lg-row-reverse">
+                <div class="col-lg-6">
+                    <div class="fullwidth-project-image">
+                        <img src="{% static 'images/c2.jpeg' %}" class="img-fluid" alt="Activités récréatives">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="fullwidth-project-content d-flex align-items-center">
+                        <div class="content-wrapper">
+                            <h3>Programme Récréatif et Éducatif à la Maison Kwetu</h3>
+                            <p>Des activités divertissantes et instructives ont été spécialement conçues pour stimuler la créativité et les compétences sociales des enfants. Ces ateliers permettent un développement harmonieux tout en créant des souvenirs joyeux pour ces jeunes en situation difficile.</p>
+                            <ul class="project-details">
+                                <li><i class="fas fa-check-circle me-2"></i> Ateliers artistiques et manuels</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Jeux collectifs éducatifs</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Séances de contes et d'expression</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Initiation aux technologies numériques</li>
+                            </ul>
+                            <div class="project-stats mt-4">
+                                <div class="row">
+                                    <div class="col-4">
+                                        <div class="stat-number">20+</div>
+                                        <div class="stat-label">Ateliers organisés</div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="stat-number">100%</div>
+                                        <div class="stat-label">Enfants participants</div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="stat-number">15</div>
+                                        <div class="stat-label">Animateurs bénévoles</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Width Project 5 -->
+    <section class="fullwidth-project-section py-0">
+        <div class="container-fluid p-0">
+            <div class="row g-0">
+                <div class="col-lg-6">
+                    <div class="fullwidth-project-image">
+                        <img src="{% static 'images/c3.jpeg' %}" class="img-fluid" alt="Soins de santé">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="fullwidth-project-content d-flex align-items-center">
+                        <div class="content-wrapper">
+                            <h3>Campagne Médicale et Soutien Psychosocial</h3>
+                            <p>Une attention particulière a été portée à la santé physique et mentale des enfants avec l'organisation d'une consultation médicale complète et des entretiens individuels avec des psychologues pour assurer leur bien-être global.</p>
+                            <ul class="project-details">
+                                <li><i class="fas fa-check-circle me-2"></i> Consultations médicales gratuites</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Bilans de santé complets</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Soutien psychologique personnalisé</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Distribution de produits pharmaceutiques</li>
+                            </ul>
+                            <div class="project-stats mt-4">
+                                <div class="row">
+                                    <div class="col-4">
+                                        <div class="stat-number">150+</div>
+                                        <div class="stat-label">Consultations réalisées</div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="stat-number">8</div>
+                                        <div class="stat-label">Médecins mobilisés</div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="stat-number">5</div>
+                                        <div class="stat-label">Psychologues engagés</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Width Project 6 (Reversed) -->
+    <section class="fullwidth-project-section py-0">
+        <div class="container-fluid p-0">
+            <div class="row g-0 flex-lg-row-reverse">
+                <div class="col-lg-6">
+                    <div class="fullwidth-project-image">
+                        <img src="{% static 'images/c4.jpeg' %}" class="img-fluid" alt="Infrastructures améliorées">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="fullwidth-project-content d-flex align-items-center">
+                        <div class="content-wrapper">
+                            <h3>Amélioration des Infrastructures d'Accueil</h3>
+                            <p>Un volet important de notre intervention a concerné l'amélioration du cadre de vie des enfants grâce à la réhabilitation des espaces de vie, la fourniture de matériel de couchage et l'optimisation des installations sanitaires.</p>
+                            <ul class="project-details">
+                                <li><i class="fas fa-check-circle me-2"></i> Rénovation des dortoirs et espaces communs</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Fourniture de literie et mobilier</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Amélioration des installations sanitaires</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Création d'espaces verts et de jeux</li>
+                            </ul>
+                            <div class="project-stats mt-4">
+                                <div class="row">
+                                    <div class="col-4">
+                                        <div class="stat-number">10</div>
+                                        <div class="stat-label">Dortoirs rénovés</div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="stat-number">200+</div>
+                                        <div class="stat-label">Équipements fournis</div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="stat-number">5</div>
+                                        <div class="stat-label">Espaces communs aménagés</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Width Project 7 -->
+    <section class="fullwidth-project-section py-0">
+        <div class="container-fluid p-0">
+            <div class="row g-0">
+                <div class="col-lg-6">
+                    <div class="fullwidth-project-image">
+                        <img src="{% static 'images/c5.jpeg' %}" class="img-fluid" alt="Formation des encadrants">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="fullwidth-project-content d-flex align-items-center">
+                        <div class="content-wrapper">
+                            <h3>Renforcement des Capacités des Éducateurs</h3>
+                            <p>Un programme de formation a été dispensé au personnel encadrant de la Maison Kwetu pour améliorer leurs compétences pédagogiques et psychosociales, garantissant ainsi un accompagnement de qualité pour les enfants.</p>
+                            <ul class="project-details">
+                                <li><i class="fas fa-check-circle me-2"></i> Formation aux techniques pédagogiques modernes</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Ateliers de psychologie infantile</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Initiation aux premiers secours</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Échanges de bonnes pratiques</li>
+                            </ul>
+                            <div class="project-stats mt-4">
+                                <div class="row">
+                                    <div class="col-4">
+                                        <div class="stat-number">25</div>
+                                        <div class="stat-label">Encadrants formés</div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="stat-number">40+</div>
+                                        <div class="stat-label">Heures de formation</div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="stat-number">6</div>
+                                        <div class="stat-label">Modules dispensés</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Width Project 8 (Reversed) -->
+    <section class="fullwidth-project-section py-0">
+        <div class="container-fluid p-0">
+            <div class="row g-0 flex-lg-row-reverse">
+                <div class="col-lg-6">
+                    <div class="fullwidth-project-image">
+                        <img src="{% static 'images/c6.jpeg' %}" class="img-fluid" alt="Parrainage individualisé">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="fullwidth-project-content d-flex align-items-center">
+                        <div class="content-wrapper">
+                            <h3>Programme de Parrainage Individualisé</h3>
+                            <p>Un système de parrainage a été mis en place pour offrir un accompagnement personnalisé à chaque enfant, favorisant ainsi leur développement individuel et leur insertion sociale future.</p>
+                            <ul class="project-details">
+                                <li><i class="fas fa-check-circle me-2"></i> Soutien scolaire individualisé</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Orientation professionnelle</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Suivi personnalisé régulier</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Préparation à l'autonomie</li>
+                            </ul>
+                            <div class="project-stats mt-4">
+                                <div class="row">
+                                    <div class="col-4">
+                                        <div class="stat-number">80+</div>
+                                        <div class="stat-label">Parrains engagés</div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="stat-number">150</div>
+                                        <div class="stat-label">Enfants parrainés</div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="stat-number">4</div>
+                                        <div class="stat-label">Rencontres annuelles</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Width Project 9 -->
+    <section class="fullwidth-project-section py-0">
+        <div class="container-fluid p-0">
+            <div class="row g-0">
+                <div class="col-lg-6">
+                    <div class="fullwidth-project-image">
+                        <img src="{% static 'images/c7.jpeg' %}" class="img-fluid" alt="Événement festif">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="fullwidth-project-content d-flex align-items-center">
+                        <div class="content-wrapper">
+                            <h3>Célébration et Événement Festif</h3>
+                            <p>La visite s'est conclue par une grande fête avec animations musicales, spectacle des enfants et partage d'un repas festif, créant ainsi des moments de joie et de convivialité inoubliables.</p>
+                            <ul class="project-details">
+                                <li><i class="fas fa-check-circle me-2"></i> Spectacle et talents des enfants</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Animation musicale et culturelle</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Repas festif et gâteau géant</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Remise de cadeaux personnalisés</li>
+                            </ul>
+                            <div class="project-stats mt-4">
+                                <div class="row">
+                                    <div class="col-4">
+                                        <div class="stat-number">1</div>
+                                        <div class="stat-label">Grande fête organisée</div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="stat-number">200+</div>
+                                        <div class="stat-label">Participants</div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="stat-number">3</div>
+                                        <div class="stat-label">Heures de célébration</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Width Project 10 (Reversed) -->
+    <section class="fullwidth-project-section py-0">
+        <div class="container-fluid p-0">
+            <div class="row g-0 flex-lg-row-reverse">
+                <div class="col-lg-6">
+                    <div class="fullwidth-project-image">
+                        <img src="{% static 'images/c8.jpeg' %}" class="img-fluid" alt="Engagement durable">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="fullwidth-project-content d-flex align-items-center">
+                        <div class="content-wrapper">
+                            <h3>Engagement Durable et Perspectives Futures</h3>
+                            <p>Notre intervention à la Maison Kwetu s'inscrit dans une vision à long terme avec un plan d'accompagnement progressif visant l'autonomisation des enfants et la pérennisation des actions engagées.</p>
+                            <ul class="project-details">
+                                <li><i class="fas fa-check-circle me-2"></i> Plan de suivi à long terme</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Programme d'autonomisation progressive</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Partenariats institutionnels durables</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Évaluation continue des impacts</li>
+                            </ul>
+                            <div class="project-stats mt-4">
+                                <div class="row">
+                                    <div class="col-4">
+                                        <div class="stat-number">5</div>
+                                        <div class="stat-label">Ans d'engagement</div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="stat-number">12</div>
+                                        <div class="stat-label">Visites annuelles programmées</div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="stat-number">10</div>
+                                        <div class="stat-label">Partenaires impliqués</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Structure et Fonctionnement Section -->
+    <section class="values-section">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <h2 class="section-title">Structure et Fonctionnement</h2>
+                    <p class="lead">Une organisation transparente et efficace au service des plus vulnérables</p>
+                </div>
+            </div>
+            
+            <div class="row mb-5">
+                <div class="col-lg-12">
+                    <h3 class="mb-4 text-center" style="color: var(--primary-color);">Structure Organisationnelle</h3>
+                    
+                    <div class="row">
+                        <div class="col-md-6 mb-4">
+                            <div class="structure-card p-4 h-100">
+                                <div class="d-flex align-items-center mb-3">
+                                    <div class="structure-icon me-3">
+                                        <i class="fas fa-users"></i>
+                                    </div>
+                                    <h4 class="mb-0">Conseil d'administration</h4>
+                                </div>
+                                <p class="mb-2"><strong>L'organe décisionnel principal</strong> de la fondation. Il veille au respect des objectifs, à la bonne gestion des ressources et à la définition des grandes orientations.</p>
+                                <p class="mb-1"><strong>Composition :</strong></p>
+                                <ul>
+                                    <li>Président(e)</li>
+                                    <li>Vice-président(e)</li>
+                                    <li>Secrétaire général(e)</li>
+                                    <li>Trésorier(ère)</li>
+                                    <li>Membres actifs (experts, représentants des bénéficiaires, etc.)</li>
+                                </ul>
+                                <p class="mb-1"><strong>Rôle :</strong></p>
+                                <ul>
+                                    <li>Définir la stratégie annuelle</li>
+                                    <li>Valider les budgets et les projets</li>
+                                    <li>Nommer le directeur exécutif</li>
+                                    <li>Assurer le respect des statuts et de la mission</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-6 mb-4">
+                            <div class="structure-card p-4 h-100">
+                                <div class="d-flex align-items-center mb-3">
+                                    <div class="structure-icon me-3">
+                                        <i class="fas fa-tasks"></i>
+                                    </div>
+                                    <h4 class="mb-0">Direction exécutive / Coordination</h4>
+                                </div>
+                                <p class="mb-2"><strong>Responsable de la mise en œuvre des activités</strong> et du pilotage opérationnel.</p>
+                                <p class="mb-1"><strong>Tâches :</strong></p>
+                                <ul>
+                                    <li>Gestion quotidienne des programmes</li>
+                                    <li>Coordination des équipes (salariés, bénévoles, partenaires)</li>
+                                    <li>Suivi administratif et financier</li>
+                                    <li>Représentation extérieure de la fondation</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="row">
+                        <div class="col-md-6 mb-4">
+                            <div class="structure-card p-4 h-100">
+                                <div class="d-flex align-items-center mb-3">
+                                    <div class="structure-icon me-3">
+                                        <i class="fas fa-clipboard-list"></i>
+                                    </div>
+                                    <h4 class="mb-0">Commissions ou comités spécifiques</h4>
+                                </div>
+                                <p class="mb-2">Selon les besoins, la fondation peut créer des <strong>groupes de travail thématiques</strong> :</p>
+                                <ul>
+                                    <li>Comité scientifique (si appui à la recherche)</li>
+                                    <li>Comité de suivi des bénéficiaires</li>
+                                    <li>Comité de levée de fonds</li>
+                                    <li>Comité éthique ou juridique</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-6 mb-4">
+                            <div class="structure-card p-4 h-100">
+                                <div class="d-flex align-items-center mb-3">
+                                    <div class="structure-icon me-3">
+                                        <i class="fas fa-hands-helping"></i>
+                                    </div>
+                                    <h4 class="mb-0">Bénévoles et membres actifs</h4>
+                                </div>
+                                <p class="mb-2">Les bénévoles peuvent intervenir dans <strong>divers domaines</strong> :</p>
+                                <ul>
+                                    <li>Accompagnement des malades</li>
+                                    <li>Organisation d'événements</li>
+                                    <li>Communication</li>
+                                    <li>Collecte de dons</li>
+                                    <li>Soutien logistique</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mb-5">
+                <div class="col-lg-12">
+                    <h3 class="mb-4 text-center" style="color: var(--primary-color);">Fonctionnement Opérationnel</h3>
+                    
+                    <div class="row">
+                        <div class="col-md-4 mb-4">
+                            <div class="operation-card text-center p-4 h-100">
+                                <div class="operation-icon mb-3">
+                                    <i class="fas fa-calendar-alt"></i>
+                                </div>
+                                <h4>Réunions</h4>
+                                <ul class="text-start">
+                                    <li>Réunions du conseil d'administration : 2 à 4 fois par an</li>
+                                    <li>Assemblée générale annuelle : bilan moral, financier, renouvellement des mandats</li>
+                                    <li>Réunions de coordination : selon les projets en cours</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-4 mb-4">
+                            <div class="operation-card text-center p-4 h-100">
+                                <div class="operation-icon mb-3">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <h4>Planification des activités</h4>
+                                <ul class="text-start">
+                                    <li>Élaboration d'un plan d'action annuel</li>
+                                    <li>Suivi régulier des projets et indicateurs de résultats</li>
+                                    <li>Rapports périodiques internes et externes</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-4 mb-4">
+                            <div class="operation-card text-center p-4 h-100">
+                                <div class="operation-icon mb-3">
+                                    <i class="fas fa-money-bill-wave"></i>
+                                </div>
+                                <h4>Gestion financière</h4>
+                                <ul class="text-start">
+                                    <li>Comptabilité tenue de façon transparente</li>
+                                    <li>Rapports financiers annuels</li>
+                                    <li>Contrôle par un expert-comptable</li>
+                                    <li>Utilisation exclusive des fonds pour les missions statutaires</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="row justify-content-center">
+                        <div class="col-md-8">
+                            <div class="funding-card p-4 text-center">
+                                <div class="funding-icon mb-3">
+                                    <i class="fas fa-donate"></i>
+                                </div>
+                                <h4>Sources de financement</h4>
+                                <div class="row mt-4">
+                                    <div class="col-md-6 mb-3">
+                                        <div class="funding-source p-3">
+                                            <i class="fas fa-gift mb-2"></i>
+                                            <h5>Dons et legs</h5>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <div class="funding-source p-3">
+                                            <i class="fas fa-hand-holding-usd mb-2"></i>
+                                            <h5>Subventions publiques ou privées</h5>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <div class="funding-source p-3">
+                                            <i class="fas fa-handshake mb-2"></i>
+                                            <h5>Partenariats institutionnels</h5>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <div class="funding-source p-3">
+                                            <i class="fas fa-glass-cheers mb-2"></i>
+                                            <h5>Activités de collecte de fonds</h5>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mb-5">
+                <div class="col-lg-12">
+                    <h3 class="mb-4 text-center" style="color: var(--primary-color);">Suivi et Évaluation</h3>
+                    
+                    <div class="row">
+                        <div class="col-md-4 mb-4">
+                            <div class="evaluation-card text-center p-4 h-100">
+                                <div class="evaluation-icon mb-3">
+                                    <i class="fas fa-chart-pie"></i>
+                                </div>
+                                <h4>Évaluation des projets</h4>
+                                <p>Mise en place d'un système d'évaluation (impact, efficacité, retour des bénéficiaires)</p>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-4 mb-4">
+                            <div class="evaluation-card text-center p-4 h-100">
+                                <div class="evaluation-icon mb-3">
+                                    <i class="fas fa-file-alt"></i>
+                                </div>
+                                <h4>Rapports d'activités</h4>
+                                <p>Publication d'un rapport d'activités annuel transparent et détaillé</p>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-4 mb-4">
+                            <div class="evaluation-card text-center p-4 h-100">
+                                <div class="evaluation-icon mb-3">
+                                    <i class="fas fa-bullhorn"></i>
+                                </div>
+                                <h4>Communication</h4>
+                                <p>Communication régulière auprès des donateurs, partenaires et grand public</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-12">
+                    <h3 class="mb-4 text-center" style="color: var(--primary-color);">Principes de Gouvernance</h3>
+                    
+                    <div class="principles-container p-5 rounded">
+                        <div class="row">
+                            <div class="col-md-6 mb-4">
+                                <div class="principle-item">
+                                    <div class="principle-icon">
+                                        <i class="fas fa-eye"></i>
+                                    </div>
+                                    <div class="principle-content">
+                                        <h4>Transparence</h4>
+                                        <p>Dans la gestion, les décisions et l'utilisation des fonds</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-md-6 mb-4">
+                                <div class="principle-item">
+                                    <div class="principle-icon">
+                                        <i class="fas fa-university"></i>
+                                    </div>
+                                    <div class="principle-content">
+                                        <h4>Indépendance</h4>
+                                        <p>Vis-à-vis de toute influence politique ou commerciale</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-md-6 mb-4">
+                                <div class="principle-item">
+                                    <div class="principle-icon">
+                                        <i class="fas fa-user-friends"></i>
+                                    </div>
+                                    <div class="principle-content">
+                                        <h4>Participation</h4>
+                                        <p>Implication des parties prenantes (bénéficiaires, familles, experts)</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-md-6 mb-4">
+                                <div class="principle-item">
+                                    <div class="principle-icon">
+                                        <i class="fas fa-balance-scale"></i>
+                                    </div>
+                                    <div class="principle-content">
+                                        <h4>Redevabilité</h4>
+                                        <p>Comptes rendus réguliers auprès des membres et des donateurs</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-5">
+                <div class="col-lg-8 mx-auto">
+                    <div class="summary-card text-center p-5 rounded">
+                        <div class="summary-icon mb-3">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h3 class="mb-3">En résumé</h3>
+                        <p class="lead">La Fondation Les Amis de Gaucher NSEKA repose sur une structure souple mais rigoureuse, pensée pour garantir efficacité, transparence et engagement durable. Sa gouvernance est partagée entre un conseil d'administration stratégique et une direction exécutive engagée sur le terrain.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="values-section">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <h2 class="section-title">Nos Valeurs Fondamentales</h2>
+                    <p class="lead">Les principes qui guident notre action humanitaire</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-6 col-lg-3">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h4>Solidarité</h4>
+                        <p>Agir ensemble pour soutenir les plus vulnérables et créer des liens de fraternité authentiques.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-hands-helping"></i>
+                        </div>
+                        <h4>Partage</h4>
+                        <p>Partager nos ressources, notre temps et notre énergie pour alléger les souffrances des plus démunis.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h4>Dignité</h4>
+                        <p>Respect inconditionnel de la dignité de chaque personne, sans discrimination aucune.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-hand-holding-heart"></i>
+                        </div>
+                        <h4>Empathie</h4>
+                        <p>Écouter, comprendre et ressentir les besoins des autres pour mieux y répondre.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="mission-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <div class="mission-icon">
+                        <i class="fas fa-dove"></i>
+                    </div>
+                    <h2 class="section-title">Notre Mission</h2>
+                    <p class="lead">Soutenir, aider et accompagner les personnes vulnérables</p>
+                    <p style="text-align: justify;">La Fondation LES AMIS DE GAUCHER NSEKA a pour mission de venir en aide aux personnes vulnérables en RDC, en particulier les enfants orphelins, les personnes âgées abandonnées, les malades sans soutien, les personnes handicapées et toutes les personnes en situation de précarité extrême.</p>
+                    <p style="text-align: justify;">Nous luttons contre la pauvreté, les inégalités sociales et toutes les formes de discrimination par des actions concrètes sur le terrain : distribution de nourriture, prise en charge médicale, soutien scolaire, hébergement d'urgence, et programmes d'autonomisation.</p>
+                    <a href="{% url 'vision' %}" class="btn btn-foundation mt-4">Découvrir nos programmes</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- Founder Message Section -->
+    <section class="about-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <video class="img-fluid rounded shadow" autoplay loop muted playsinline>
+                        <img src="{% static 'images/logo2.png' %}" class="img-fluid" alt="Soins de santé">
+                        Votre navigateur ne supporte pas la vidéo.
+                    </video>
+                </div>
+
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <h2 class="section-title">Mot du Fondateur</h2>
+                    <p style="text-align: justify;">Chers amis, chers bienfaiteurs,</p>
+                    <p style="text-align: justify;">En ma qualité de Fondateur de l'organisation LES AMIS DE GAUCHER NSEKA, je tiens à exprimer ma profonde gratitude envers tous ceux qui soutiennent notre action humanitaire.</p>
+                    <p style="text-align: justify;">Notre fondation s'inscrit dans une vision de solidarité et de partage avec les plus démunis. Chaque jour, nous sommes témoins des difficultés auxquelles sont confrontées les personnes vulnérables dans notre pays : enfants sans accès à l'éducation, personnes âgées abandonnées, malades sans soins, familles en situation d'extrême pauvreté.</p>
+                    <p style="text-align: justify;">Face à ces défis immenses, nous avons choisi d'agir concrètement, avec humilité et détermination. Chaque sourire que nous parvenons à faire naître, chaque vie que nous aidons à améliorer, renforce notre conviction que l'humanité et la solidarité peuvent transformer notre société.</p>
+                    <p style="text-align: justify;">Je vous invite à nous rejoindre dans cette belle aventure humaine, car c'est ensemble que nous pourrons bâtir une RDC plus juste et solidaire.</p>
+                    <p style="text-align: right;"><b>Ridie NSEKA GAUCHER</b></p>
+                    <p style="text-align: right;"><b>Fondateur</b></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section text-center">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3 col-6 mb-4 mb-md-0">
+                    <div class="stat-number">2500+</div>
+                    <p>Personnes aidées</p>
+                </div>
+                <div class="col-md-3 col-6 mb-4 mb-md-0">
+                    <div class="stat-number">15</div>
+                    <p>Provinces touchées</p>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="stat-number">120+</div>
+                    <p>Actions humanitaires</p>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="stat-number">5</div>
+                    <p>Ans d'engagement</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section class="news-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Actualités Récentes</h2>
+                <p class="lead">Suivez nos actions sur le terrain et nos projets en cours</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-md-6 col-lg-4">
+                    <div class="news-card">
+                        <img src="{% static 'images/a2.jpeg' %}" class="img-fluid" alt="Distribution alimentaire">
+                        <div class="p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <span class="news-tag">Action</span>
+                                <span class="news-date"><i class="far fa-calendar me-2"></i>06 Août 2025</span>
+                            </div>
+                            <h4 class="mt-3">Distribution des Kits Scolaires aux Orphelins</h4>
+                            <p>Nous avons distribué les kits scolaires aux orphelins de la MAISON KWETU au quartier KANINA à 5 ans</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="news-card">
+                        <img src="{% static 'images/a3.jpeg' %}" class="img-fluid" alt="Visite orphelinat">
+                        <div class="p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <span class="news-tag">Enfants</span>
+                                <span class="news-date"><i class="far fa-calendar me-2"></i>6 Août 2025</span>
+                            </div>
+                            <h4 class="mt-3">Visite à l'orphelinat MAISON KWETU</h4>
+                            <p>Notre équipe s'est rendue à l'orphelinat pour apporter des fournitures scolaires et autres biens</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="news-card">
+                        <img src="{% static 'images/a4.jpeg' %}" class="img-fluid" alt="Campagne médicale">
+                        <div class="p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <span class="news-tag">Santé</span>
+                                <span class="news-date"><i class="far fa-calendar me-2"></i>06 Août 2025</span>
+                            </div>
+                            <h4 class="mt-3">Dons des denrées alimentaires à MAISON KWETU</h4>
+                            <p>En collaboration avec nos partenaires, nous avons donné le sourire aux orphelins de la Maison KWETU</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5">
+                <a href="{% url 'news' %}" class="btn btn-foundation">Voir toutes les actualités</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto text-center">
+                    <div class="cta-icon">
+                        <i class="fas fa-hand-holding-heart"></i>
+                    </div>
+                    <h2 class="mb-4">Soutenez Notre Action Humanitaire</h2>
+                    <p class="lead mb-5">Votre don, même modeste, peut changer des vies et redonner l'espoir à ceux qui en ont le plus besoin</p>
+                    <a href="{% url 'vision' %}" class="btn btn-foundation me-3">Faire un Don</a>
+                    <a href="{% url 'vision' %}" class="btn btn-outline-foundation">Devenir Bénévole</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <style>
+        /* Structure et Fonctionnement Styles */
+        .structure-card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            border-left: 4px solid var(--primary-color);
+        }
+        
+        .structure-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+        }
+        
+        .structure-icon {
+            width: 50px;
+            height: 50px;
+            background: rgba(26, 147, 111, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-color);
+            font-size: 1.5rem;
+        }
+        
+        .operation-card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+        }
+        
+        .operation-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+        }
+        
+        .operation-icon {
+            width: 70px;
+            height: 70px;
+            background: rgba(26, 147, 111, 0.1);
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-color);
+            font-size: 2rem;
+        }
+        
+        .funding-card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+        }
+        
+        .funding-icon {
+            width: 70px;
+            height: 70px;
+            background: rgba(242, 100, 25, 0.1);
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--secondary-color);
+            font-size: 2rem;
+        }
+        
+        .funding-source {
+            background: rgba(26, 147, 111, 0.05);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+        
+        .funding-source:hover {
+            background: rgba(26, 147, 111, 0.1);
+            transform: translateY(-3px);
+        }
+        
+        .funding-source i {
+            font-size: 1.8rem;
+            color: var(--primary-color);
+        }
+        
+        .evaluation-card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+        }
+        
+        .evaluation-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+        }
+        
+        .evaluation-icon {
+            width: 70px;
+            height: 70px;
+            background: rgba(58, 124, 165, 0.1);
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent-color);
+            font-size: 2rem;
+        }
+        
+        .principles-container {
+            background: linear-gradient(135deg, rgba(26, 147, 111, 0.05) 0%, rgba(58, 124, 165, 0.05) 100%);
+            border: 1px solid rgba(26, 147, 111, 0.1);
+        }
+        
+        .principle-item {
+            display: flex;
+            align-items: flex-start;
+        }
+        
+        .principle-icon {
+            width: 50px;
+            height: 50px;
+            background: rgba(26, 147, 111, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-color);
+            font-size: 1.5rem;
+            margin-right: 15px;
+            flex-shrink: 0;
+        }
+        
+        .summary-card {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--accent-color) 100%);
+            color: white;
+        }
+        
+        .summary-icon {
+            width: 70px;
+            height: 70px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+    </style>
+{% endblock %}

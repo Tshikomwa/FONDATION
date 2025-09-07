@@ -1,0 +1,333 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+    <!-- Breadcrumb Section -->
+    <section class="breadcrumb-section">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="{% url 'home' %}">Accueil</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Nos Actions</li>
+                </ol>
+            </nav>
+            <h1 class="breadcrumb-title">Nos Actions sur le Terrain</h1>
+        </div>
+    </section>
+
+    <!-- Hero Projects Section -->
+    <section class="hero-projects-section py-5">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <h2 class="section-title">Nos Actions Humanitaires</h2>
+                    <p class="lead">Des initiatives concrètes pour aider les personnes vulnérables à travers la RDC</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Width Project 1 -->
+    <section class="fullwidth-project-section py-0">
+        <div class="container-fluid p-0">
+            <div class="row g-0">
+                <div class="col-lg-6">
+                    <div class="fullwidth-project-image">
+                        <img src="{% static 'images/a2.jpeg' %}" class="img-fluid" alt="Soutien aux enfants orphelins">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="fullwidth-project-content d-flex align-items-center">
+                        <div class="content-wrapper">
+                            <h3>Soutien aux Enfants Orphelins de la MAISON KWETU</h3>
+                            <p>Notre fondation apporte un soutien régulier aux enfants orphelins de la Maison Kwetu en fournissant des kits scolaires complets, des uniformes, et une aide alimentaire nutritionnelle. Nous organisons également des activités éducatives et récréatives pour favoriser leur développement personnel.</p>
+                            <ul class="project-details">
+                                <li><i class="fas fa-check-circle me-2"></i> Distribution de kits scolaires complets</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Soutien alimentaire régulier</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Activités éducatives et récréatives</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Suivi médical et psychosocial</li>
+                            </ul>
+                            <div class="project-stats mt-4">
+                                <div class="row">
+                                    <div class="col-4">
+                                        <div class="stat-number">150+</div>
+                                        <div class="stat-label">Enfants soutenus</div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="stat-number">500+</div>
+                                        <div class="stat-label">Kits distribués</div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="stat-number">12</div>
+                                        <div class="stat-label">Mois d'accompagnement</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Width Project 2 (Reversed) -->
+    <section class="fullwidth-project-section py-0">
+        <div class="container-fluid p-0">
+            <div class="row g-0 flex-lg-row-reverse">
+                <div class="col-lg-6">
+                    <div class="fullwidth-project-image">
+                        <img src="{% static 'images/b3.jpeg' %}" class="img-fluid" alt="Soutien éducatif aux enfants">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="fullwidth-project-content d-flex align-items-center">
+                        <div class="content-wrapper">
+                            <h3>Programme Éducatif pour Enfants Défavorisés</h3>
+                            <p>Notre programme éducatif vise à offrir aux enfants défavorisés l'accès à une éducation de qualité. Nous rénovons des salles de classe, formons des enseignants et fournissons du matériel pédagogique adapté pour créer un environnement d'apprentissage favorable.</p>
+                            <ul class="project-details">
+                                <li><i class="fas fa-check-circle me-2"></i> Rénovation d'infrastructures scolaires</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Formation des enseignants</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Fourniture de matériel pédagogique</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Parrainage scolaire</li>
+                            </ul>
+                            <div class="project-stats mt-4">
+                                <div class="row">
+                                    <div class="col-4">
+                                        <div class="stat-number">5</div>
+                                        <div class="stat-label">Écoles soutenues</div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="stat-number">45</div>
+                                        <div class="stat-label">Enseignants formés</div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="stat-number">800+</div>
+                                        <div class="stat-label">Élèves bénéficiaires</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Width Project 3 -->
+    <section class="fullwidth-project-section py-0">
+        <div class="container-fluid p-0">
+            <div class="row g-0">
+                <div class="col-lg-6">
+                    <div class="fullwidth-project-image">
+                        <img src="{% static 'images/a3.jpeg' %}" class="img-fluid" alt="Aide alimentaire aux familles">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="fullwidth-project-content d-flex align-items-center">
+                        <div class="content-wrapper">
+                            <h3>Aide Alimentaire d'Urgence aux Familles</h3>
+                            <p>Notre programme d'aide alimentaire vise à soutenir les familles en situation de précarité extrême. Nous distribuons des paniers alimentaires nutritifs et organisons des cantines communautaires pour assurer la sécurité alimentaire des populations vulnérables.</p>
+                            <ul class="project-details">
+                                <li><i class="fas fa-check-circle me-2"></i> Distribution de paniers alimentaires</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Cantines communautaires</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Programme de nutrition infantile</li>
+                                <li><i class="fas fa-check-circle me-2"></i> Sensibilisation à la sécurité alimentaire</li>
+                            </ul>
+                            <div class="project-stats mt-4">
+                                <div class="row">
+                                    <div class="col-4">
+                                        <div class="stat-number">1200+</div>
+                                        <div class="stat-label">Familles aidées</div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="stat-number">8</div>
+                                        <div class="stat-label">Communautés</div>
+                                    </div>
+                                    <div class="col-4">
+                                        <div class="stat-number">15+</div>
+                                        <div class="stat-label">Tonnes de nourriture</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Additional Projects Grid -->
+    <section class="projects-grid-section py-5 bg-light">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <h2 class="section-title">Autres Actions en Cours</h2>
+                    <p class="lead">Découvrez nos autres programmes humanitaires à travers le pays</p>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="project-grid-card">
+                        <div class="project-grid-image">
+                            <img src="{% static 'images/project-health.jpg' %}" class="img-fluid" alt="Soins de santé">
+                        </div>
+                        <div class="project-grid-content p-4">
+                            <h4>Soins de Santé Primaires</h4>
+                            <p>Consultations médicales gratuites et distribution de médicaments essentiels aux populations isolées.</p>
+                            <a href="#" class="btn btn-outline-primary btn-sm">En savoir plus</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="project-grid-card">
+                        <div class="project-grid-image">
+                            <img src="{% static 'images/project-elderly.jpg' %}" class="img-fluid" alt="Aide aux personnes âgées">
+                        </div>
+                        <div class="project-grid-content p-4">
+                            <h4>Soutien aux Personnes Âgées</h4>
+                            <p>Programme d'accompagnement et de soutien aux personnes âgées abandonnées ou isolées.</p>
+                            <a href="#" class="btn btn-outline-primary btn-sm">En savoir plus</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="project-grid-card">
+                        <div class="project-grid-image">
+                            <img src="{% static 'images/project-women.jpg' %}" class="img-fluid" alt="Autonomisation des femmes">
+                        </div>
+                        <div class="project-grid-content p-4">
+                            <h4>Autonomisation des Femmes</h4>
+                            <p>Formation professionnelle et microcrédits pour favoriser l'indépendance économique des femmes.</p>
+                            <a href="#" class="btn btn-outline-primary btn-sm">En savoir plus</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-5" style="background: linear-gradient(135deg, var(--primary-color) 0%, var(--accent-color) 100%);">
+        <div class="container text-center py-4">
+            <h2 class="mb-4 text-white">Soutenez nos Actions sur le Terrain</h2>
+            <p class="lead mb-4 text-white">Votre don permet de concrétiser ces projets et de changer la vie des personnes vulnérables</p>
+            <a href="#" class="btn btn-light btn-lg me-3">Faire un Don</a>
+            <a href="#" class="btn btn-outline-light btn-lg">Devenir Partenaire</a>
+        </div>
+    </section>
+
+    <style>
+        .breadcrumb-section {
+            background: linear-gradient(135deg, rgba(26, 147, 111, 0.1) 0%, rgba(58, 124, 165, 0.1) 100%);
+            padding: 40px 0;
+            margin-bottom: 30px;
+        }
+        
+        .breadcrumb-title {
+            color: var(--primary-color);
+            font-weight: 700;
+            margin-top: 15px;
+        }
+        
+        .fullwidth-project-section {
+            margin-bottom: 0;
+        }
+        
+        .fullwidth-project-image {
+            height: 600px;
+            overflow: hidden;
+        }
+        
+        .fullwidth-project-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .fullwidth-project-image:hover img {
+            transform: scale(1.05);
+        }
+        
+        .fullwidth-project-content {
+            background: white;
+            height: 600px;
+            padding: 60px;
+        }
+        
+        .content-wrapper {
+            max-width: 500px;
+        }
+        
+        .project-details {
+            list-style: none;
+            padding: 0;
+            margin: 20px 0;
+        }
+        
+        .project-details li {
+            margin-bottom: 10px;
+            color: var(--primary-color);
+        }
+        
+        .project-stats {
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+        }
+        
+        .stat-number {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+        
+        .stat-label {
+            font-size: 0.9rem;
+            color: #666;
+        }
+        
+        .project-grid-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            height: 100%;
+        }
+        
+        .project-grid-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+        }
+        
+        .project-grid-image {
+            height: 250px;
+            overflow: hidden;
+        }
+        
+        .project-grid-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+        
+        .project-grid-card:hover .project-grid-image img {
+            transform: scale(1.1);
+        }
+        
+        @media (max-width: 992px) {
+            .fullwidth-project-image,
+            .fullwidth-project-content {
+                height: auto;
+            }
+            
+            .fullwidth-project-content {
+                padding: 40px 20px;
+            }
+        }
+    </style>
+{% endblock %}

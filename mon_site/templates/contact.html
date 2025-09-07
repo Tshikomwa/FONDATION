@@ -1,0 +1,366 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+    <!-- Breadcrumb Section -->
+    <section class="breadcrumb-section">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="{% url 'home' %}">Accueil</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Contact</li>
+                </ol>
+            </nav>
+            <h1 class="breadcrumb-title">Contactez-nous</h1>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mb-5 mb-lg-0">
+                    <h2 class="section-title mb-4">Envoyez-nous un message</h2>
+                    <form id="contactForm" method="post" novalidate>
+                        {% csrf_token %}
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group mb-4">
+                                    <label for="name" class="form-label">Nom complet *</label>
+                                    <input type="text" class="form-control" id="name" name="name" required>
+                                    <div class="invalid-feedback">Veuillez entrer votre nom.</div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group mb-4">
+                                    <label for="email" class="form-label">Adresse email *</label>
+                                    <input type="email" class="form-control" id="email" name="email" required>
+                                    <div class="invalid-feedback">Veuillez entrer une adresse email valide.</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-group mb-4">
+                            <label for="subject" class="form-label">Sujet *</label>
+                            <input type="text" class="form-control" id="subject" name="subject" required>
+                            <div class="invalid-feedback">Veuillez entrer un sujet.</div>
+                        </div>
+                        <div class="form-group mb-4">
+                            <label for="message" class="form-label">Message *</label>
+                            <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+                            <div class="invalid-feedback">Veuillez entrer votre message.</div>
+                        </div>
+                        <button type="submit" class="btn btn-foundation">Envoyer le message</button>
+                    </form>
+                    <div id="formSuccess" class="alert alert-success mt-4" style="display: none;">
+                        Votre message a été envoyé avec succès! Nous vous répondrons dans les plus brefs délais.
+                    </div>
+                </div>
+                
+                <div class="col-lg-4">
+                    <div class="contact-info-card p-4 rounded shadow-sm">
+                        <h3 class="mb-4">Informations de contact</h3>
+                        
+                        <div class="contact-item d-flex mb-4">
+                            <div class="contact-icon me-3" style="color: var(--primary-color);">
+                                <i class="fas fa-map-marker-alt fa-lg"></i>
+                            </div>
+                            <div>
+                                <h5>Adresse</h5>
+                                <p>Kinshasa, République Démocratique du Congo</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item d-flex mb-4">
+                            <div class="contact-icon me-3" style="color: var(--primary-color);">
+                                <i class="fas fa-phone fa-lg"></i>
+                            </div>
+                            <div>
+                                <h5>Téléphone</h5>
+                                <p>+243 81 234 5678</p>
+                                <p>+243 82 345 6789</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item d-flex mb-4">
+                            <div class="contact-icon me-3" style="color: var(--primary-color);">
+                                <i class="fas fa-envelope fa-lg"></i>
+                            </div>
+                            <div>
+                                <h5>Email</h5>
+                                <p>info@fondationgns.cd</p>
+                                <p>contact@fondationgns.cd</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item d-flex">
+                            <div class="contact-icon me-3" style="color: var(--primary-color);">
+                                <i class="fas fa-clock fa-lg"></i>
+                            </div>
+                            <div>
+                                <h5>Heures d'ouverture</h5>
+                                <p>Lundi - Vendredi: 8h00 - 17h00</p>
+                                <p>Samedi: 9h00 - 12h00</p>
+                            </div>
+                        </div>
+                        
+                        <div class="social-links mt-4 pt-3 border-top">
+                            <h5 class="mb-3">Suivez-nous</h5>
+                            <div class="d-flex gap-3">
+                                <a href="https://facebook.com/AmisDeGaucherNseka" class="social-link"><i class="fab fa-facebook-f fa-lg"></i></a>
+                                <a href="https://twitter.com/FondationGNS" class="social-link"><i class="fab fa-twitter fa-lg"></i></a>
+                                <a href="https://linkedin.com/company/fondation-gaucher-nseka" class="social-link"><i class="fab fa-linkedin-in fa-lg"></i></a>
+                                <a href="https://instagram.com/fondation_gns" class="social-link"><i class="fab fa-instagram fa-lg"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center mb-4">Notre localisation</h2>
+            <div class="map-container rounded shadow-sm overflow-hidden">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63732.47693704682!2d25.42146845!3d-10.7164454!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x197a7b6d62db4d37%3A0x8e3f693e1e0e6b28!2sKolwezi%2C%20Democratic%20Republic%20of%20the%20Congo!5e0!3m2!1sfr!2scd!4v1725702012345!5m2!1sfr!2scd" 
+                    width="100%" 
+                    height="450" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FAQ Section -->
+    <section class="faq-section py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Questions fréquentes</h2>
+                <p class="lead">Trouvez des réponses aux questions les plus courantes</p>
+            </div>
+            
+            <div class="accordion" id="faqAccordion">
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingOne">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                            Comment soutenir la fondation ?
+                        </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Vous pouvez soutenir notre action de plusieurs manières : faire un don financier, devenir bénévole, organiser une collecte de fonds, ou même simplement partager nos actions autour de vous. Chaque geste compte !
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingTwo">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            Comment devenir bénévole ?
+                        </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Pour devenir bénévole, remplissez le formulaire de bénévolat disponible sur notre site ou contactez-nous directement. Nous évaluerons ensemble vos compétences et disponibilités pour vous proposer des missions adaptées.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingThree">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                            Comment sont utilisés les dons ?
+                        </button>
+                    </h2>
+                    <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Nous garantissons une utilisation transparente des dons. Plus de 85% des fonds sont directement alloués à nos programmes sur le terrain. Un rapport financier détaillé est publié annuellement et accessible à tous nos donateurs.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFour">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                            Puis-je faire un don en nature ?
+                        </button>
+                    </h2>
+                    <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Oui, nous acceptons les dons en nature (nourriture, vêtements, médicaments, fournitures scolaires, etc.). Contactez-nous au préalable pour coordonner la logistique et nous assurer que vos dons correspondent à nos besoins actuels.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFive">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                            Comment proposer un partenariat ?
+                        </button>
+                    </h2>
+                    <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Nous sommes ouverts aux partenariats avec entreprises, associations et institutions. Contactez-nous via le formulaire en précisant votre proposition de partenariat. Notre équipe étudiera votre demande et vous recontactera rapidement.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-5" style="background-color: var(--primary-color);">
+        <div class="container text-center py-4">
+            <h2 class="mb-4 text-white">Ensemble, aidons les plus vulnérables</h2>
+            <p class="lead mb-4 text-white">Votre soutien fait la différence dans la vie des personnes démunies</p>
+            <a href="#" class="btn btn-light btn-lg me-3">Faire un Don</a>
+            <a href="#" class="btn btn-outline-light btn-lg">Devenir Bénévole</a>
+        </div>
+    </section>
+
+    <style>
+        .breadcrumb-section {
+            background: linear-gradient(135deg, rgba(26, 147, 111, 0.1) 0%, rgba(58, 124, 165, 0.1) 100%);
+            padding: 40px 0;
+            margin-bottom: 30px;
+        }
+        
+        .breadcrumb-title {
+            color: var(--primary-color);
+            font-weight: 700;
+            margin-top: 15px;
+        }
+        
+        .contact-info-card {
+            background: white;
+            border-top: 4px solid var(--primary-color);
+        }
+        
+        .contact-icon {
+            width: 30px;
+            text-align: center;
+        }
+        
+        .social-link {
+            display: inline-flex;
+            width: 45px;
+            height: 45px;
+            background-color: rgba(26, 147, 111, 0.1);
+            color: var(--primary-color);
+            border-radius: 50%;
+            text-align: center;
+            justify-content: center;
+            align-items: center;
+            transition: all 0.3s;
+        }
+        
+        .social-link:hover {
+            background-color: var(--primary-color);
+            color: white;
+            transform: translateY(-3px);
+        }
+        
+        .accordion-button:not(.collapsed) {
+            background-color: rgba(26, 147, 111, 0.1);
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+        
+        .accordion-button:focus {
+            box-shadow: 0 0 0 0.25rem rgba(26, 147, 111, 0.25);
+            border-color: var(--primary-color);
+        }
+        
+        .btn-foundation {
+            background: linear-gradient(135deg, var(--secondary-color) 0%, #d85a12 100%);
+            color: var(--white-color);
+            border-radius: 30px;
+            padding: 12px 28px;
+            font-weight: 600;
+            transition: all 0.3s;
+            border: none;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+        }
+        
+        .btn-foundation:hover {
+            background: linear-gradient(135deg, #d85a12 0%, #bf4e0c 100%);
+            color: var(--white-color);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+        }
+    </style>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+    // Validation du formulaire de contact
+    document.addEventListener('DOMContentLoaded', function() {
+        const form = document.getElementById('contactForm');
+        const successMessage = document.getElementById('formSuccess');
+        
+        form.addEventListener('submit', function(event) {
+            event.preventDefault();
+            
+            // Réinitialiser les messages de validation
+            const inputs = form.querySelectorAll('.form-control');
+            inputs.forEach(input => {
+                input.classList.remove('is-invalid');
+            });
+            
+            // Valider les champs
+            let isValid = true;
+            
+            // Validation du nom
+            const nameInput = document.getElementById('name');
+            if (!nameInput.value.trim()) {
+                nameInput.classList.add('is-invalid');
+                isValid = false;
+            }
+            
+            // Validation de l'email
+            const emailInput = document.getElementById('email');
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailInput.value.trim() || !emailPattern.test(emailInput.value)) {
+                emailInput.classList.add('is-invalid');
+                isValid = false;
+            }
+            
+            // Validation du sujet
+            const subjectInput = document.getElementById('subject');
+            if (!subjectInput.value.trim()) {
+                subjectInput.classList.add('is-invalid');
+                isValid = false;
+            }
+            
+            // Validation du message
+            const messageInput = document.getElementById('message');
+            if (!messageInput.value.trim()) {
+                messageInput.classList.add('is-invalid');
+                isValid = false;
+            }
+            
+            // Si le formulaire est valide, afficher le message de succès
+            if (isValid) {
+                // En conditions réelles, vous enverriez les données au serveur ici
+                form.reset();
+                successMessage.style.display = 'block';
+                
+                // Masquer le message après 5 secondes
+                setTimeout(() => {
+                    successMessage.style.display = 'none';
+                }, 5000);
+            }
+        });
+        
+        // Enlever la validation lors de la saisie
+        const inputs = form.querySelectorAll('.form-control');
+        inputs.forEach(input => {
+            input.addEventListener('input', function() {
+                this.classList.remove('is-invalid');
+            });
+        });
+    });
+</script>
+{% endblock %}

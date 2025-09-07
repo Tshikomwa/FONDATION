@@ -1,0 +1,204 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+    <!-- Breadcrumb Section -->
+    <section class="breadcrumb-section">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="{% url 'home' %}">Accueil</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Notre Vision</li>
+                </ol>
+            </nav>
+            <h1 class="breadcrumb-title">Notre Vision</h1>
+        </div>
+    </section>
+
+    <!-- Vision Header Section -->
+    <section class="py-5" style="background: linear-gradient(rgba(26, 147, 111, 0.1), rgba(58, 124, 165, 0.1));">
+        <div class="container text-center py-4">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="vision-icon mb-4">
+                        <i class="fas fa-eye fa-4x" style="color: var(--primary-color);"></i>
+                    </div>
+                    <h2 class="mb-4">Notre Vision pour une RDC Solidaire</h2>
+                    <p class="lead">Construire une République Démocratique du Congo où chaque personne vulnérable trouve soutien, dignité et espoir en un avenir meilleur.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision Details Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <h3 class="mb-4" style="color: var(--primary-color);">Notre Vision à Long Terme</h3>
+                    <p class="mb-4">Nous aspirons à une société congolaise où la solidarité n'est pas une option mais une valeur fondamentale, où les plus forts tendent la main aux plus faibles, et où personne n'est laissé pour compte.</p>
+                    
+                    <div class="vision-point mb-4">
+                        <div class="d-flex align-items-start mb-3">
+                            <div class="vision-point-icon me-3">
+                                <i class="fas fa-heart" style="color: var(--secondary-color);"></i>
+                            </div>
+                            <div>
+                                <h5>Une société inclusive</h5>
+                                <p>Où chaque personne, regardless de sa situation, trouve sa place et contribue au développement commun.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="vision-point mb-4">
+                        <div class="d-flex align-items-start mb-3">
+                            <div class="vision-point-icon me-3">
+                                <i class="fas fa-shield-alt" style="color: var(--secondary-color);"></i>
+                            </div>
+                            <div>
+                                <h5>Une protection pour les vulnérables</h5>
+                                <p>Un réseau de soutien solide pour les personnes âgées, les enfants en difficulté, les malades et les handicapés.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="vision-point mb-4">
+                        <div class="d-flex align-items-start mb-3">
+                            <div class="vision-point-icon me-3">
+                                <i class="fas fa-hand-holding-heart" style="color: var(--secondary-color);"></i>
+                            </div>
+                            <div>
+                                <h5>Une culture du partage</h5>
+                                <p>Où le partage des ressources, du temps et des compétences devient naturel et valorisé.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="vision-image-container text-center">
+                        <img src="{% static 'images/vision-image.jpg' %}" alt="Notre Vision" class="img-fluid rounded shadow">
+                        <div class="vision-quote mt-4 p-4 rounded" style="background-color: rgba(26, 147, 111, 0.1);">
+                            <blockquote class="mb-0">
+                                <p class="font-italic">"Notre vision est celle d'une RDC où la solidarité n'est pas un slogan mais une réalité vécue au quotidien."</p>
+                                <footer class="blockquote-footer mt-2">Ridie NSEKA GAUCHER, <cite title="Source Title">Fondateur</cite></footer>
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How We Achieve Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Comment nous concrétisons notre vision</h2>
+            </div>
+            
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="approach-card text-center p-4 h-100">
+                        <div class="approach-icon mb-3">
+                            <i class="fas fa-users fa-3x" style="color: var(--primary-color);"></i>
+                        </div>
+                        <h4 class="mb-3">Mobilisation Communautaire</h4>
+                        <p>Impliquer les communautés locales dans l'identification et la réponse aux besoins des plus vulnérables.</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4">
+                    <div class="approach-card text-center p-4 h-100">
+                        <div class="approach-icon mb-3">
+                            <i class="fas fa-handshake fa-3x" style="color: var(--primary-color);"></i>
+                        </div>
+                        <h4 class="mb-3">Partenariats Stratégiques</h4>
+                        <p>Collaborer avec des institutions, entreprises et autres ONG pour maximiser notre impact.</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4">
+                    <div class="approach-card text-center p-4 h-100">
+                        <div class="approach-icon mb-3">
+                            <i class="fas fa-chart-line fa-3x" style="color: var(--primary-color);"></i>
+                        </div>
+                        <h4 class="mb-3">Programmes Durables</h4>
+                        <p>Développer des solutions pérennes qui créent un impact durable dans la vie des bénéficiaires.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-5" style="background: linear-gradient(135deg, var(--primary-color) 0%, var(--accent-color) 100%);">
+        <div class="container text-center py-4">
+            <h2 class="mb-4 text-white">Partagez notre vision ?</h2>
+            <p class="lead mb-4 text-white">Rejoignez-nous dans cette mission humanitaire et contribuez à construire une RDC plus solidaire</p>
+            <a href="#" class="btn btn-light btn-lg me-3">Soutenir notre vision</a>
+            <a href="#" class="btn btn-outline-light btn-lg">Nous contacter</a>
+        </div>
+    </section>
+
+    <style>
+        .breadcrumb-section {
+            background: linear-gradient(135deg, rgba(26, 147, 111, 0.1) 0%, rgba(58, 124, 165, 0.1) 100%);
+            padding: 40px 0;
+            margin-bottom: 30px;
+        }
+        
+        .breadcrumb-title {
+            color: var(--primary-color);
+            font-weight: 700;
+            margin-top: 15px;
+        }
+        
+        .vision-icon {
+            width: 100px;
+            height: 100px;
+            background: rgba(26, 147, 111, 0.1);
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .vision-point-icon {
+            width: 30px;
+            height: 30px;
+            background: rgba(242, 100, 25, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 5px;
+        }
+        
+        .approach-card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+        }
+        
+        .approach-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+        }
+        
+        .approach-icon {
+            width: 80px;
+            height: 80px;
+            background: rgba(26, 147, 111, 0.1);
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .vision-quote {
+            border-left: 4px solid var(--secondary-color);
+        }
+    </style>
+{% endblock %}

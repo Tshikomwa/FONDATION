@@ -1,0 +1,519 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+    <!-- Breadcrumb Section -->
+    <section class="breadcrumb-section">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="{% url 'home' %}">Accueil</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">À propos</li>
+                </ol>
+            </nav>
+            <h1 class="breadcrumb-title">À propos de la Fondation LES AMIS DE GAUCHER NSEKA</h1>
+        </div>
+    </section>
+
+    <!-- About Intro Section -->
+    <section class="about-intro-section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <h2 class="section-title mb-4">Notre Mission</h2>
+                    <p class="lead">La Fondation LES AMIS DE GAUCHER NSEKA est une organisation à but non lucratif œuvrant pour l'aide aux personnes vulnérables et la lutte contre la pauvreté en République Démocratique du Congo.</p>
+                    <p>Notre fondation se consacre au soutien des personnes les plus démunies : enfants orphelins, personnes âgées abandonnées, malades sans soutien, personnes handicapées et toutes celles en situation de précarité extrême.</p>
+                    <div class="d-flex mt-4">
+                        <div class="me-4">
+                            <h3 class="text-primary">2500+</h3>
+                            <p>Personnes aidées</p>
+                        </div>
+                        <div class="me-4">
+                            <h3 class="text-primary">5+</h3>
+                            <p>Ans d'engagement</p>
+                        </div>
+                        <div>
+                            <h3 class="text-primary">15</h3>
+                            <p>Provinces touchées</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="about-image-container position-relative">
+                        <img src="{% static 'images/foundation-group.jpg' %}" alt="À propos de la Fondation LES AMIS DE GAUCHER NSEKA" class="img-fluid rounded shadow-sm">
+                        <div class="experience-badge text-white rounded-circle position-absolute top-0 start-0 p-3 shadow" style="background: var(--primary-color);">
+                            <span class="d-block fw-bold">5</span>
+                            <span class="d-block">Ans</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Mission Section -->
+    <section class="vision-mission-section py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mb-5 mb-md-0">
+                    <div class="card h-100 border-0 shadow-sm p-4">
+                        <div class="card-icon mb-3" style="color: var(--primary-color);">
+                            <i class="fas fa-eye fa-3x"></i>
+                        </div>
+                        <h3 class="card-title mb-3">Notre Vision</h3>
+                        <p class="card-text">Contribuer à l'émergence d'une RDC solidaire où chaque personne vulnérable trouve soutien, dignité et espoir en un avenir meilleur.</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card h-100 border-0 shadow-sm p-4">
+                        <div class="card-icon mb-3" style="color: var(--primary-color);">
+                            <i class="fas fa-hands-helping fa-3x"></i>
+                        </div>
+                        <h3 class="card-title mb-3">Notre Mission</h3>
+                        <p class="card-text">Soutenir concrètement les personnes vulnérables, lutter contre la pauvreté et les inégalités sociales, et promouvoir la solidarité humaine à travers toute la RDC.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Founder Message Section -->
+    <section class="py-5" style="background: linear-gradient(rgba(26, 147, 111, 0.05), rgba(58, 124, 165, 0.1));">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-4 text-center mb-4 mb-lg-0">
+                    <img src="{% static 'images/gaucher-nseka-founder.jpg' %}" alt="Ridie NSEKA GAUCHER" class="img-fluid rounded-circle shadow" style="max-width: 280px;">
+                    <h4 class="mt-3">Ridie NSEKA GAUCHER</h4>
+                    <p class="text-muted">Fondateur et Président de la Fondation</p>
+                </div>
+                <div class="col-lg-8">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <h3 class="card-title mb-4">Message du Fondateur</h3>
+                            <blockquote class="blockquote mb-0">
+                                <p class="font-italic">"Notre humanité se mesure à notre capacité à tendre la main aux plus vulnérables. Chaque être humain, quelle que soit sa situation, mérite dignité, respect et espoir en un avenir meilleur. C'est cette conviction qui a donné naissance à la Fondation LES AMIS DE GAUCHER NSEKA."</p>
+                                <footer class="blockquote-footer mt-3">Ridie NSEKA GAUCHER, <cite title="Source Title">Fondateur et Président</cite></footer>
+                            </blockquote>
+                            <div class="mt-4">
+                                <p>Notre action s'inscrit dans une vision de solidarité concrète et d'engagement authentique envers ceux que la vie a fragilisés. Chaque jour, nous sommes témoins des difficultés auxquelles sont confrontées les personnes vulnérables dans notre pays, et chaque jour, nous choisissons d'agir.</p>
+                                <p>Notre fondation est bien plus qu'une organisation caritative ; c'est une grande famille unie par des valeurs humanistes et la volonté de construire une société plus juste et solidaire.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="values-section py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Nos Valeurs</h2>
+                <p class="lead">Les principes qui guident nos actions humanitaires</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="value-card text-center p-4">
+                        <div class="value-icon text-white rounded-circle mx-auto mb-3" style="background: var(--primary-color);">
+                            <i class="fas fa-heart fa-2x"></i>
+                        </div>
+                        <h4 class="mb-3">Solidarité</h4>
+                        <p>Agir ensemble pour soutenir les plus vulnérables et créer des liens de fraternité authentiques.</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="value-card text-center p-4">
+                        <div class="value-icon text-white rounded-circle mx-auto mb-3" style="background: var(--primary-color);">
+                            <i class="fas fa-hands-helping fa-2x"></i>
+                        </div>
+                        <h4 class="mb-3">Partage</h4>
+                        <p>Partager nos ressources, notre temps et notre énergie pour alléger les souffrances des plus démunis.</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="value-card text-center p-4">
+                        <div class="value-icon text-white rounded-circle mx-auto mb-3" style="background: var(--primary-color);">
+                            <i class="fas fa-shield-alt fa-2x"></i>
+                        </div>
+                        <h4 class="mb-3">Dignité</h4>
+                        <p>Respect inconditionnel de la dignité de chaque personne, sans discrimination aucune.</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="value-card text-center p-4">
+                        <div class="value-icon text-white rounded-circle mx-auto mb-3" style="background: var(--primary-color);">
+                            <i class="fas fa-hand-holding-heart fa-2x"></i>
+                        </div>
+                        <h4 class="mb-3">Empathie</h4>
+                        <p>Écouter, comprendre et ressentir les besoins des autres pour mieux y répondre.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team-section py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Notre Équipe</h2>
+                <p class="lead">Des bénévoles dévoués au service des plus vulnérables</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="team-card text-center">
+                        <div class="team-image mb-3">
+                            <img src="{% static 'images/team-founder.jpg' %}" alt="Fondateur" class="img-fluid rounded-circle">
+                        </div>
+                        <h4 class="mb-1">Ridie NSEKA GAUCHER</h4>
+                        <p class="text-muted">Fondateur & Président</p>
+                        <p class="small">Visionnaire et leader humanitaire</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="team-card text-center">
+                        <div class="team-image mb-3">
+                            <img src="{% static 'images/team-vice.jpg' %}" alt="Vice-Présidente" class="img-fluid rounded-circle">
+                        </div>
+                        <h4 class="mb-1">Marie Lukunku</h4>
+                        <p class="text-muted">Vice-Présidente</p>
+                        <p class="small">Coordinatrice des Programmes</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="team-card text-center">
+                        <div class="team-image mb-3">
+                            <img src="{% static 'images/team-secretary.jpg' %}" alt="Secrétaire Général" class="img-fluid rounded-circle">
+                        </div>
+                        <h4 class="mb-1">Paul Senga</h4>
+                        <p class="text-muted">Secrétaire Général</p>
+                        <p class="small">Responsable Administration</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="team-card text-center">
+                        <div class="team-image mb-3">
+                            <img src="{% static 'images/team-treasurer.jpg' %}" alt="Trésorier" class="img-fluid rounded-circle">
+                        </div>
+                        <h4 class="mb-1">Chantal Mbuyi</h4>
+                        <p class="text-muted">Trésorière</p>
+                        <p class="small">Gestion des Ressources</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- History Section -->
+    <section class="history-section py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Notre Histoire</h2>
+                <p class="lead">Un parcours marqué par l'engagement humanitaire</p>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-year">2019</div>
+                    <div class="timeline-content">
+                        <h4>Fondation de l'organisation</h4>
+                        <p>Création de la Fondation LES AMIS DE GAUCHER NSEKA par Ridie NSEKA GAUCHER et un groupe de bénévoles engagés.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-year">2020</div>
+                    <div class="timeline-content">
+                        <h4>Premières actions humanitaires</h4>
+                        <p>Lancement des premiers programmes d'aide aux personnes vulnérables dans 3 provinces de la RDC.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-year">2021</div>
+                    <div class="timeline-content">
+                        <h4>Expansion des programmes</h4>
+                        <p>Développement de programmes supplémentaires et extension de nos actions à 8 provinces.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-year">2022</div>
+                    <div class="timeline-content">
+                        <h4>Reconnaissance officielle</h4>
+                        <p>Obtention du statut d'organisation sans but lucratif et reconnaissance par les autorités congolaises.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-year">2023</div>
+                    <div class="timeline-content">
+                        <h4>Croissance significative</h4>
+                        <p>Plus de 1000 personnes aidées directement et expansion à 15 provinces de la RDC.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-year">2024</div>
+                    <div class="timeline-content">
+                        <h4>Nouveaux partenariats</h4>
+                        <p>Établissement de partenariats stratégiques avec d'autres organisations humanitaires internationales.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section class="partners-section py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Nos Partenaires</h2>
+                <p class="lead">Des collaborations qui renforcent notre action humanitaire</p>
+            </div>
+            
+            <div class="row align-items-center justify-content-center">
+                <div class="col-6 col-md-4 col-lg-2 mb-4">
+                    <div class="partner-logo">
+                        <img src="{% static 'images/partner-gouv.png' %}" alt="Gouvernement de la RDC" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2 mb-4">
+                    <div class="partner-logo">
+                        <img src="{% static 'images/partner-ong.png' %}" alt="ONG Internationale" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2 mb-4">
+                    <div class="partner-logo">
+                        <img src="{% static 'images/partner-communaute.png' %}" alt="Communautés Locales" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2 mb-4">
+                    <div class="partner-logo">
+                        <img src="{% static 'images/partner-sante.png' %}" alt="Institutions de Santé" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2 mb-4">
+                    <div class="partner-logo">
+                        <img src="{% static 'images/partner-education.png' %}" alt="Institutions Éducatives" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2 mb-4">
+                    <div class="partner-logo">
+                        <img src="{% static 'images/partner-entreprises.png' %}" alt="Entreprises Sociales" class="img-fluid">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-5" style="background: linear-gradient(135deg, var(--primary-color) 0%, var(--accent-color) 100%);">
+        <div class="container text-center py-4">
+            <h2 class="mb-4 text-white">Prêt à nous soutenir ?</h2>
+            <p class="lead mb-4 text-white">Rejoignez-nous dans notre mission humanitaire et faites la différence dans la vie des plus vulnérables</p>
+            <a href="#" class="btn btn-light btn-lg me-3">Faire un Don</a>
+            <a href="#" class="btn btn-outline-light btn-lg">Devenir Bénévole</a>
+        </div>
+    </section>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+    // Animation pour la timeline
+    document.addEventListener('DOMContentLoaded', function() {
+        // Animation des éléments de la timeline au défilement
+        const timelineItems = document.querySelectorAll('.timeline-item');
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = 1;
+                    entry.target.style.transform = 'translateX(0)';
+                }
+            });
+        }, { threshold: 0.1 });
+        
+        timelineItems.forEach(item => {
+            item.style.opacity = 0;
+            item.style.transition = 'all 0.8s ease';
+            observer.observe(item);
+        });
+        
+        // Animation des logos partenaires au survol
+        const partnerLogos = document.querySelectorAll('.partner-logo img');
+        partnerLogos.forEach(logo => {
+            logo.addEventListener('mouseenter', function() {
+                this.style.transform = 'scale(1.1)';
+                this.style.transition = 'transform 0.3s ease';
+            });
+            
+            logo.addEventListener('mouseleave', function() {
+                this.style.transform = 'scale(1)';
+            });
+        });
+    });
+</script>
+
+<style>
+    /* Styles spécifiques pour la page About */
+    .about-intro-section {
+        background-color: #fff;
+    }
+    
+    .experience-badge {
+        width: 80px;
+        height: 80px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        transform: translate(-20%, -20%);
+        background: var(--primary-color);
+    }
+    
+    .value-icon {
+        width: 80px;
+        height: 80px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--primary-color);
+    }
+    
+    .team-image {
+        overflow: hidden;
+    }
+    
+    .team-image img {
+        transition: transform 0.3s ease;
+    }
+    
+    .team-image:hover img {
+        transform: scale(1.1);
+    }
+    
+    .timeline {
+        position: relative;
+        max-width: 800px;
+        margin: 0 auto;
+    }
+    
+    .timeline::before {
+        content: '';
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 4px;
+        height: 100%;
+        background: linear-gradient(to bottom, var(--primary-color), var(--secondary-color), var(--accent-color));
+    }
+    
+    .timeline-item {
+        display: flex;
+        justify-content: flex-end;
+        padding-right: 30px;
+        position: relative;
+        margin-bottom: 50px;
+        width: 50%;
+        transform: translateX(-50px);
+    }
+    
+    .timeline-item:nth-child(even) {
+        align-self: flex-end;
+        justify-content: flex-start;
+        padding-left: 30px;
+        padding-right: 0;
+        left: 50%;
+        transform: translateX(50px);
+    }
+    
+    .timeline-year {
+        background: var(--primary-color);
+        color: white;
+        padding: 10px 15px;
+        border-radius: 5px;
+        position: absolute;
+        top: 0;
+        z-index: 1;
+        font-weight: bold;
+    }
+    
+    .timeline-item .timeline-year {
+        right: -70px;
+    }
+    
+    .timeline-item:nth-child(even) .timeline-year {
+        left: -70px;
+    }
+    
+    .timeline-content {
+        background: white;
+        padding: 20px;
+        border-radius: 5px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        width: calc(100% - 40px);
+        border-left: 4px solid var(--secondary-color);
+    }
+    
+    .timeline-item:nth-child(even) .timeline-content {
+        border-left: none;
+        border-right: 4px solid var(--accent-color);
+    }
+    
+    .partner-logo {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100px;
+        padding: 15px;
+        filter: grayscale(100%);
+        opacity: 0.7;
+        transition: all 0.3s ease;
+    }
+    
+    .partner-logo:hover {
+        filter: grayscale(0%);
+        opacity: 1;
+    }
+    
+    .card-icon {
+        color: var(--primary-color) !important;
+    }
+    
+    @media (max-width: 768px) {
+        .timeline::before {
+            left: 30px;
+        }
+        
+        .timeline-item,
+        .timeline-item:nth-child(even) {
+            width: 100%;
+            padding-left: 70px;
+            padding-right: 0;
+            left: 0;
+            transform: translateX(0);
+        }
+        
+        .timeline-item .timeline-year,
+        .timeline-item:nth-child(even) .timeline-year {
+            left: 0;
+            right: auto;
+        }
+        
+        .timeline-content {
+            border-left: 4px solid var(--secondary-color);
+            border-right: none;
+        }
+    }
+</style>
+{% endblock %}
